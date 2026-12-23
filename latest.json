@@ -7,17 +7,18 @@
     "code": 12
   },
   "windows": {
-    "version": "1.0.0",
-    "notes": "首发正式版：含应用内检查更新，以后有新版本会自动提示（20 小时内最多一次），也可在设置里手动检查。",
-    "url": "https://music.xgquan.com:8180/dl/JRoom-win-v1.0.0.exe",
-    "urlFallback": "https://github.com/auqdnvia/jroom-release/releases/download/win-v1.0.0/JRoom-win-v1.0.0.exe"
+    "version": "1.2.0",
+    "notes": "v1.2.0 架构与体验全面升级：曲库多音字与拼音检索提速超 1000 倍，0-RTT 秒切歌与本地缓存加速；新增歌手/专辑浏览、抖音热歌榜 Top 10、收藏与歌单跨端云同步、鼠标穿透桌面歌词、均衡器音效与睡眠定时；修复带 MV 筛选、逐字歌词尾字瞬跳与麦克风长时间监听延迟漂移。",
+    "url": "https://music.xgquan.com:8180/dl/JRoom-win-v1.2.0.exe",
+    "urlFallback": "https://github.com/oldjiang12/jroom-release/releases/download/win-v1.2.0/JRoom-win-v1.2.0.exe",
+    "sha256": "86902f032c608f8e20f2cff9dbdd361264f642ef5148fb62508904fe3c41b3a6"
   },
   "androidtv": {
-    "version": "1.1.1",
-    "notes": "v1.1.1 电视桌面 Logo 与横幅重做：去除纯黑方块底框，升级为无底框透明悬浮高清图标（最高 384×384，完美适配雷鸟桌面卡片与浅色设置页），同步修复 App 顶栏黑框及 16:9 横幅中文乱码并升至 1280×720 高清。",
-    "url": "https://music.xgquan.com:8180/dl/JRoomTV-v1.1.1.apk",
-    "urlFallback": "https://github.com/auqdnvia/jroom-release/releases/download/tv-v1.1.1/JRoomTV-v1.1.1.apk",
-    "sha256": "280113162857eb3df237992fc24c045cf3ae41270c1be4312f64692eda100c2f",
-    "code": 8
+    "version": "1.2.0",
+    "notes": "v1.2.0 客厅 KTV 体验全面升级：扫码 H5 升级为点歌+遥控+已点三栏台（支持置顶、切歌、重唱、原伴唱、音量与均衡器，TV 设置可切换仅允许点歌）；K 歌空队列自动暖场公放（点歌即刻让位）；全屏舞台新增角落扫码码、下一首提示与闲置自动回舞台；新增电视输出均衡器 EQ、外接 USB 麦直通开关及搜索直达歌手/长按快捷菜单。",
+    "url": "https://music.xgquan.com:8180/dl/JRoomTV-v1.2.0.apk",
+    "urlFallback": "https://github.com/oldjiang12/jroom-release/releases/download/tv-v1.2.0/JRoomTV-v1.2.0.apk",
+    "sha256": "dc73d42317663176d9e45a436fdea178ddbcc7fbfea79eed2274384cfe901688",
+    "code": 9
   }
 }
