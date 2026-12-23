@@ -7,11 +7,11 @@
     "code": 12
   },
   "windows": {
-    "version": "1.2.0",
-    "notes": "v1.2.0 架构与体验全面升级：曲库多音字与拼音检索提速超 1000 倍，0-RTT 秒切歌与本地缓存加速；新增歌手/专辑浏览、抖音热歌榜 Top 10、收藏与歌单跨端云同步、鼠标穿透桌面歌词、均衡器音效与睡眠定时；修复带 MV 筛选、逐字歌词尾字瞬跳与麦克风长时间监听延迟漂移。",
-    "url": "https://music.xgquan.com:8180/dl/JRoom-win-v1.2.0.exe",
-    "urlFallback": "https://github.com/oldjiang12/jroom-release/releases/download/win-v1.2.0/JRoom-win-v1.2.0.exe",
-    "sha256": "86902f032c608f8e20f2cff9dbdd361264f642ef5148fb62508904fe3c41b3a6"
+    "version": "1.2.1",
+    "notes": "v1.2.1 修复播放带 MV 歌曲弹出独立视频窗口的问题（改为仅在 K 歌舞台内嵌渲染）；修复外网加密地址（单填外网、主框直填外网或设置保存后）连接无响应及 LibVLC 3.0.20 外网流媒体认证问题，并在设置页新增独立「测试外网」按钮。",
+    "url": "https://music.xgquan.com:8180/dl/JRoom-win-v1.2.1.exe",
+    "urlFallback": "https://github.com/oldjiang12/jroom-release/releases/download/win-v1.2.1/JRoom-win-v1.2.1.exe",
+    "sha256": "dd65d42adb5f66c61bb2683312c3294d255a7e167f297794000ca274fe75d07e"
   },
   "androidtv": {
     "version": "1.2.0",
