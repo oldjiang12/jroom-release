@@ -14,11 +14,11 @@
     "sha256": "dd65d42adb5f66c61bb2683312c3294d255a7e167f297794000ca274fe75d07e"
   },
   "androidtv": {
-    "version": "1.2.0",
-    "notes": "v1.2.0 客厅 KTV 体验全面升级：扫码 H5 升级为点歌+遥控+已点三栏台（支持置顶、切歌、重唱、原伴唱、音量与均衡器，TV 设置可切换仅允许点歌）；K 歌空队列自动暖场公放（点歌即刻让位）；全屏舞台新增角落扫码码、下一首提示与闲置自动回舞台；新增电视输出均衡器 EQ、外接 USB 麦直通开关及搜索直达歌手/长按快捷菜单。",
-    "url": "https://music.xgquan.com:8180/dl/JRoomTV-v1.2.0.apk",
-    "urlFallback": "https://github.com/oldjiang12/jroom-release/releases/download/tv-v1.2.0/JRoomTV-v1.2.0.apk",
-    "sha256": "dc73d42317663176d9e45a436fdea178ddbcc7fbfea79eed2274384cfe901688",
-    "code": 9
+    "version": "1.3.0",
+    "code": 10,
+    "notes": "电视点歌台焕新。方向键直达待播、原伴唱、切歌和更多控制。短按点歌，长按打开菜单，返回时保留选歌位置。切歌前可确认，连续播放更稳定。",
+    "url": "https://github.com/oldjiang12/jroom-release/releases/download/tv-v1.3.0/JRoomTV-v1.3.0.apk",
+    "urlFallback": "https://music.xgquan.com:8180/dl/JRoomTV-v1.3.0.apk",
+    "sha256": "0315da1ad9455d0970944cb4be3cb445c5b1f28465740ded2ce89235091177ea"
   }
 }
