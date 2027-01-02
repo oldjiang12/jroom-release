@@ -10,6 +10,7 @@
     "version": "1.3.0",
     "notes": "Windows 1.3.0 同步 Mac 三栏首页、歌词与已点列表、K 歌舞台。新增扫码点歌与遥控、升降调、歌单导入与分组、家庭点歌记录、曲库整理、歌词及伴奏补齐。升级请退出旧版，再用下载的新文件替换旧程序。",
     "url": "https://music.xgquan.com:8180/dl/JRoom-win-v1.3.0.exe",
+    "urlFallback": "https://github.com/oldjiang12/jroom-release/releases/download/win-v1.3.0/JRoom-win-v1.3.0.exe",
     "sha256": "3aa2b51b6756993067d55224d791888d13d126db6687d19bc53b37ffdc05ccb8"
   },
   "androidtv": {
